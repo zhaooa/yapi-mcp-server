@@ -34,8 +34,7 @@ cp env.example .env
 
 ### 环境变量
 
-- `YAPI_BASE_URL`: YApi 服务器地址 (默认: https://yapi.hdltest.com)
-- `YAPI_TOKEN`: YApi 访问令牌 (可选，用于需要认证的操作)
+- `YAPI_BASE_URL`: YApi 服务器地址 (默认: https://yapi.test.com)
 - `YAPI_USERMAE`: YApi 访问令牌 (可选，用于需要认证的操作)
 - `YAPI_PASSWORD`: YApi 访问令牌 (可选，用于需要认证的操作)
 
@@ -53,8 +52,9 @@ cp env.example .env
         "yapi-mcp-server",
       ],
       "env": {
-        "YAPI_BASE_URL": "https://yapi.hdltest.com",
-        "YAPI_TOKEN": "YOUR_YAPI_TOKEN_HERE"
+        "YAPI_BASE_URL": "https://your-yapi-server.com",
+        "YAPI_USERNAME": "your_username_here",
+        "YAPI_PASSWORD": "your_password_here"
       }
     }
   }
@@ -208,7 +208,7 @@ await callTool('get_interface_detail', {
 
 ## 注意事项
 
-1. 某些操作需要 YApi Token 认证，请确保正确配置 `YAPI_TOKEN` 环境变量
+1. 某些操作需要 YApi Token 认证
 2. 确保您的 YApi 服务器地址正确且可访问
 3. 接口 ID 和项目 ID 需要准确，错误的 ID 会导致操作失败
 
