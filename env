@@ -1,0 +1,12 @@
+# YApi 服务器配置
+YAPI_BASE_URL=https://yapi.hdltest.com
+
+# 认证方式1: Token认证
+YAPI_TOKEN=9ede272557f8b80963b5bf04eef92799b347b4abf1af52fa4f70968bf9c3cada
+
+# 认证方式2: 用户名密码认证
+YAPI_USERNAME=1007024452@qq.com
+YAPI_PASSWORD=zz951102
+
+# 日志级别
+LOG_LEVEL=info 

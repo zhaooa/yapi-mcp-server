@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "yapi": {
+      "command": "node",
+      "args": [
+        "D:\\code\\yapi-mcp-server\\dist\\index.js"
+      ],
+      "env": {
+        "YAPI_BASE_URL": "https://yapi.hdltest.com",
+        "YAPI_TOKEN": "9ede272557f8b80963b5bf04eef92799b347b4abf1af52fa4f70968bf9c3cada",
+        "YAPI_USERNAME": "1007024452@qq.com",
+        "YAPI_PASSWORD": "zz951102"
+      }
+    }
+  }
+}
